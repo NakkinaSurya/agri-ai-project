@@ -42,7 +42,7 @@ Some crop values are sample/demo values and not fully real-time agricultural dat
 
 ## 🌐 Live Demo
 
-(Add your Netlify link after deployment)
+https://agri-ai-predictor.netlify.app/
 
 ---
 
